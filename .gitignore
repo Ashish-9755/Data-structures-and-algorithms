@@ -1,0 +1,13 @@
+*.o
+*.out
+*.exe
+*.dSYM/
+a.out
+
+*.txt
+*.pdf
+*.bin
+
+.DS_Store
+.vscode/
+.idea/
